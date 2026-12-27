@@ -1,0 +1,27 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  min-height: 46px;
+  padding: 0 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.button-primary {
+  background: var(--accent);
+  color: var(--onAccent);
+}
+
+.button-primary:hover {
+  background: var(--selText);
+}
+
+.button-outline {
+  border: 1px solid var(--line2);
+}
+
+.button-outline:hover {
+  background: var(--hover);
+}

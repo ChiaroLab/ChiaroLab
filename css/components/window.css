@@ -1,0 +1,5 @@
+.window {
+  border: 1px solid var(--line2);
+  border-radius: 12px;
+  overflow: hidden;
+}

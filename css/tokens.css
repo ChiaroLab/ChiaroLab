@@ -1,0 +1,35 @@
+/* Colors come from the Chiaro design system. --cream, --ochre and --sun are from the logo. */
+:root {
+  color-scheme: dark;
+
+  --bar: #1d1a17;
+  --canvas: #141210;
+  --panel: #231f1c;
+  --card: #2c2824;
+  --card2: #37322d;
+  --line: #ffecd612;
+  --line2: #ffecd626;
+  --hover: #ffecd60f;
+
+  --text: #f1ebe4;
+  --text2: #b8ada1;
+  --text3: #9a8e81;
+
+  --accent: #f0a646;
+  --onAccent: #24180a;
+  --selBg: #f0a6462b;
+  --selText: #fbc27b;
+  --ring: #f3ae58;
+
+  --track: #443d37;
+  --fill: #dacfc3;
+  --thumb: #f6efe7;
+
+  --histogram-red: #ff5a4f;
+  --histogram-green: #3fcf6a;
+  --histogram-blue: #4f8cff;
+
+  --cream: #f7dcae;
+  --ochre: #c27a1e;
+  --sun: #e9a648;
+}

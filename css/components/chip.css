@@ -1,0 +1,9 @@
+.chip {
+  display: inline-block;
+  justify-self: start;
+  padding: 2px 11px;
+  border-radius: 12px;
+  background: var(--card2);
+  font-size: 14px;
+  font-weight: 500;
+}

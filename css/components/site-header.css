@@ -1,0 +1,55 @@
+/* The host is the sticky element: a sticky child could not leave its wrapper. */
+site-header {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  display: block;
+  /* Reserves the header's height until its script has run. */
+  min-height: 64px;
+  background: var(--bar);
+}
+
+.site-header {
+  display: flex;
+  align-items: center;
+  gap: clamp(14px, 2.4vw, 30px);
+  min-height: 64px;
+  padding-block: 8px;
+  border-bottom: 1px solid var(--line);
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.site-header a {
+  text-decoration: none;
+}
+
+.site-header nav {
+  display: flex;
+  gap: clamp(14px, 2.4vw, 30px);
+  margin-left: auto;
+}
+
+.site-header nav a {
+  padding: 10px 0;
+  color: var(--text2);
+}
+
+.site-header nav a:hover {
+  color: var(--text);
+}
+
+.site-header .button {
+  min-height: 44px;
+  padding: 0 16px;
+}
+
+@media (max-width: 640px) {
+  .site-header nav {
+    display: none;
+  }
+
+  .site-header .button {
+    margin-left: auto;
+  }
+}
